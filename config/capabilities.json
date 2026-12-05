@@ -1,0 +1,25 @@
+{
+  "generated_utc": "2026-11-21T21:42:00Z",
+  "capabilities": [
+    {"id": "device_info", "mode": "LIVE_HACKRF", "direct_hackrf": true, "file_mode": false, "description": "Provera HackRF One preko hackrf_info.exe (Board ID, Serial, FW, USB)"},
+    {"id": "spectrum_scan", "mode": "LIVE_AND_FILE", "direct_hackrf": true, "file_mode": true, "sample_rate_hz": "2-8 MS/s", "description": "Welch PSD, waterfall matrica, peak detection, noise floor, SNR, OBW, PNG"},
+    {"id": "record_iq", "mode": "LIVE_HACKRF", "direct_hackrf": true, "file_mode": false, "sample_rate_hz": "2-8 MS/s", "description": "Validirani RX-only CS8 IQ snimak (AMP=0, Bias-Tee=0, max 60s)"},
+    {"id": "demodulate_fm", "mode": "LIVE_AND_FILE", "direct_hackrf": true, "file_mode": true, "bandwidth_hz": 200000, "description": "WFM/NFM demodulacija sa -250 kHz offsetom, 50 us EU de-emphasis, 16 kHz WAV"},
+    {"id": "demodulate_am", "mode": "LIVE_AND_FILE", "direct_hackrf": true, "file_mode": true, "bandwidth_hz": 10000, "description": "AM envelope demodulacija za MW/SW/Avio u 16 kHz WAV"},
+    {"id": "demodulate_ssb", "mode": "LIVE_AND_FILE", "direct_hackrf": true, "file_mode": true, "bandwidth_hz": 2800, "description": "USB/LSB SSB demodulacija (Weaver/Hilbert) za radio-amaterske opsege u 16 kHz WAV"},
+    {"id": "decode_rds", "mode": "LIVE_AND_FILE", "direct_hackrf": true, "file_mode": true, "bandwidth_hz": 250000, "description": "Pilot-locked IEC 62106 RDS PI/PS/RT dekoder iz 250 kHz MPX (19 kHz pilot + 57 kHz BPSK + CRC-10)"},
+    {"id": "transcribe_audio", "mode": "FILE_AUDIO", "direct_hackrf": false, "file_mode": true, "description": "Lokalna Whisper CUDA/CPU transkripcija (ggml-medium.bin) sa vremenskim oznakama"},
+    {"id": "translate_en_sr", "mode": "TEXT_OFFLINE", "direct_hackrf": false, "file_mode": true, "description": "Offline NLLB-200 CPU prevod EN -> SR (latinica, cuva MHz/dB/UTC/URL/komande)"},
+    {"id": "translate_sr_en", "mode": "TEXT_OFFLINE", "direct_hackrf": false, "file_mode": true, "description": "Offline NLLB-200 CPU prevod SR -> EN (cuva tehničke jedinice i komande)"},
+    {"id": "decode_aprs", "mode": "FILE_OR_DEMOD_WAV", "direct_hackrf": false, "file_mode": true, "description": "Bell 202 AFSK 1200 baud AX.25/APRS dekoder sa CRC-16 proverom"},
+    {"id": "analyze_lora_candidate", "mode": "LIVE_AND_FILE", "direct_hackrf": true, "file_mode": true, "description": "Spektralna/chirp detekcija LoRa kandidata (nikad ne izmislja tekst bez CRC paketa)"},
+    {"id": "decode_meshtastic_file", "mode": "FILE_ONLY", "direct_hackrf": false, "file_mode": true, "description": "CRC32 verifikacija dokumentovanog Meshtastic EU_868/EU_433 paketa"},
+    {"id": "predict_satellite_pass", "mode": "OFFLINE_TLE", "direct_hackrf": false, "file_mode": true, "description": "Offline SGP4 predikcija prolaza satelita nad Beogradom uz epohu i starost TLE"},
+    {"id": "prepare_satdump", "mode": "PLANNING_AND_LIVE", "direct_hackrf": true, "file_mode": true, "description": "Priprema narednog Meteor-M2-3/M2-4 LRPT prolaza (frekvencija, antena, SatDump komanda)"},
+    {"id": "decode_satellite_file", "mode": "FILE_ONLY", "direct_hackrf": false, "file_mode": true, "description": "SatDump CLI dekodiranje (noaa_apt / meteor_m2-x_lrpt) ili CubeSat AX.25 telemetrije"},
+    {"id": "journal_add", "mode": "LOCAL_DB", "direct_hackrf": false, "file_mode": true, "description": "Upis u JSONL dnevnik sa punim RF metapodacima i dokazima"},
+    {"id": "journal_query", "mode": "LOCAL_DB", "direct_hackrf": false, "file_mode": true, "description": "Komande: novo (samo uzivo), sta_se_culo, sta_slusati_sada, pusti_original, obrisi_testne_zapise"},
+    {"id": "play_original", "mode": "LOCAL_FILE", "direct_hackrf": false, "file_mode": true, "description": "Vraca putanju/URL originalnog WAV/PNG dokaza za pustanje u UI plejeru"},
+    {"id": "list_evidence", "mode": "LOCAL_FILE", "direct_hackrf": false, "file_mode": true, "description": "Lista svih snimljenih dokaza (IQ, WAV, PNG, RDS, SatDump, logovi)"}
+  ]
+}

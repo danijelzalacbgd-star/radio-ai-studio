@@ -1,0 +1,62 @@
+{
+  "app_name": "Radio AI Studio",
+  "version": "1.0.0",
+  "host": "127.0.0.1",
+  "ui_port": 8765,
+  "llm_port": 8081,
+  "default_language": "sr",
+  "hardware_profile": {
+    "laptop": "HP OMEN 17-cb0xxx (7ED89EA#BED)",
+    "cpu": "Intel Core i7-9750H (6C/12T)",
+    "ram_gib": 31.88,
+    "gpu": "NVIDIA GeForce RTX 2060 (6144 MiB VRAM)",
+    "os": "Windows 11 IoT Enterprise LTSC 24H2 (26100)",
+    "sdr": "HackRF One (USB VID_1D50/PID_6089, FW 2021.03.1)"
+  },
+  "location": {
+    "city": "Beograd",
+    "lat": 44.8125,
+    "lon": 20.4612,
+    "alt_m": 117.0
+  },
+  "hackrf_safety": {
+    "rx_only": true,
+    "tx_exposed_to_llm": false,
+    "amp_default": 0,
+    "bias_tee_default": 0,
+    "sample_rate_default_hz": 2000000,
+    "sample_rate_min_hz": 2000000,
+    "sample_rate_max_hz": 8000000,
+    "max_duration_s": 60,
+    "max_capture_bytes": 268435456,
+    "lna_default": 16,
+    "vga_default": 24,
+    "fm_dc_offset_hz": 250000
+  },
+  "llm": {
+    "default_model": "D:\\Backup_WW4\\02_Offline_AI\\Models\\Qwen3-8B-Q4_K_M.gguf",
+    "default_ngl": 28,
+    "fast_battery_model": "D:\\Backup_WW4\\02_Offline_AI\\Models\\Qwen3-4B-Q4_K_M.gguf",
+    "fast_ngl": 99,
+    "context_size": 8192,
+    "llama_server_cuda": "D:\\Backup_WW4\\02_Offline_AI\\llama_cpp_cuda\\bin\\llama-server.exe",
+    "llama_server_cpu": "D:\\Backup_WW4\\02_Offline_AI\\llama_cpp_cpu\\bin\\llama-server.exe",
+    "timeout_s": 120
+  },
+  "paths": {
+    "archive_root": "D:\\Backup_WW4",
+    "studio_root": "D:\\Backup_WW4\\03_Radio_SDR_HackRF\\Radio_AI_Studio",
+    "hackrf_bin": "D:\\Backup_WW4\\03_Radio_SDR_HackRF\\Drivers_Firmware\\hackrf-tools-win64\\Library\\bin",
+    "sdrpp_exe": "D:\\Backup_WW4\\03_Radio_SDR_HackRF\\SDR_Apps\\SDRPlusPlus\\sdrpp_windows_x64\\sdrpp.exe",
+    "satdump_exe": "D:\\Backup_WW4\\03_Radio_SDR_HackRF\\Decoders\\SatDump\\satdump.exe",
+    "whisper_cuda": "D:\\Backup_WW4\\02_Offline_AI\\whisper_cpp\\bin_cuda\\Release\\whisper-cli.exe",
+    "whisper_cpu": "D:\\Backup_WW4\\02_Offline_AI\\whisper_cpp\\bin_cpu\\Release\\whisper-cli.exe",
+    "whisper_model": "D:\\Backup_WW4\\02_Offline_AI\\Models\\ggml-medium.bin",
+    "translator_dir": "D:\\Backup_WW4\\02_Offline_AI\\Translator_EN_SR",
+    "samples_dir": "D:\\Backup_WW4\\03_Radio_SDR_HackRF\\Samples_IQ",
+    "tle_dir": "D:\\Backup_WW4\\03_Radio_SDR_HackRF\\SatNOGS_TLE",
+    "journal_file": "D:\\Backup_WW4\\03_Radio_SDR_HackRF\\Radio_AI_Studio\\logs\\studio_journal.jsonl",
+    "last_check_file": "D:\\Backup_WW4\\03_Radio_SDR_HackRF\\Radio_AI_Studio\\logs\\last_check.json",
+    "evidence_dir": "D:\\Backup_WW4\\03_Radio_SDR_HackRF\\Radio_AI_Studio\\evidence"
+  }
+}
